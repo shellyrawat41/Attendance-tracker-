@@ -1,0 +1,18 @@
+Class Attendance Sheet
+Date: 13-11-2025 18:13:22
+
+Student Name         | Time In
+----------------------------------------
+Aditya               | 12:15
+SK Imam              | 12:16
+Arshit Verma         | 12:18
+Gaurav Kumar         | 12:17
+Naina Kaushik        | 12:19
+Shelly Rawat         | 12:20
+Ravi Kumar           | 12:22
+Diya                 | 12:13
+Yash                 | 12:11
+Yashika              | 12:21
+----------------------------------------
+Total Present: 10
+Total Absent: 10
